@@ -1,40 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8" />
-  <title>Password Strength Checker</title>
-  <link rel="stylesheet" href="styles.css" />
-  <!-- Particles.js -->
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script src="app.js"></script>
 </head>
 <body>
+    <div class="container">
+        <img src="assets/logo.png" class="logo">
 
-  <!-- 🌌 Particle Background Layer -->
-  <div id="particles-js"></div>
+        <h2>Login</h2>
 
-  <!-- Main Content Container -->
-  <div class="container">
-    <h2>🔐 Password Strength Checker</h2>
+        <form onsubmit="loginUser(event)">
+            <input id="login-email" type="email" placeholder="Email" required>
+            <input id="login-password" type="password" placeholder="Password" required>
+            <button>Login</button>
+        </form>
 
-    <label for="gmail">Enter Gmail:</label>
-    <input type="email" id="gmail" placeholder="example@gmail.com" required />
-
-    <label for="password">Enter Password:</label>
-    <input type="password" id="password" placeholder="Type your password" required />
-
-    <div id="feedback">Password Strength:</div>
-    <div id="strengthBar"><div class="bar-fill"></div></div>
-  </div>
-
-  <!-- JS Files -->
-  <script src="script.js"></script>
-  <script>
-    /* Call particles.js config */
-    particlesJS.load('particles-js', 'particles.json', function () {
-      console.log('particles.js loaded - background ready');
-    });
-  </script>
+        <div class="link">
+            <a href="signup.html">Don't have an account? Sign up</a>
+        </div>
+    </div>
 </body>
 </html>
-<!-- Load particles.js -->
-<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+ 

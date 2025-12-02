@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script src="app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <img src="assets/logo.png" class="logo">
+
+        <h2>Create Account</h2>
+
+        <form onsubmit="signupUser(event)">
+            <input id="signup-email" type="email" placeholder="Email" required>
+            <input id="signup-password" type="password" placeholder="Password" required>
+            <button>Signup</button>
+        </form>
+
+        <div class="link">
+            <a href="index.html">Already have an account? Login</a>
+        </div>
+    </div>
+</body>
+</html>
